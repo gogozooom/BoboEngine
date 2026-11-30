@@ -343,7 +343,6 @@ public class TextRendererTests
         [Fact]
         public void ExpectCorrectOutput()
         {
-            Engine.LogWarning($"This is the full path! : '{Path.GetFullPath(fontLocation)}'");
             var fontRender = new GameObject().AddComponent<TextRenderer>();
             fontRender.font = FontParser.Parse(fontLocation);
             fontRender.textWrap = true;
