@@ -1,12 +1,11 @@
-﻿Post Build - xcopy $(ProjectDir)Bin-Dep $(TargetDir) /E /H /I /Y
-
-
-
-Known Issues:
+﻿Known Issues:
 	- 3DConnexion event inputs being handeled on a separate thread causing errors when accessing data used by the window thread
 		* Solution: Create input buffer handled 
 	
 TODO:
+	- Add vertical and horizontal alignment support to text!!!!
+
+
 	- Add support for ALGER.TTF font (Intersecting lines with OnCurve only mesh)
 		* Maybe when creating OnCurve base mesh, look for triangle intersecting verticies, then use that as a mid point instead?
 
