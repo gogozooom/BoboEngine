@@ -339,7 +339,7 @@ public class TextRendererTests
        
     public class CalculateBoundsTests
     {
-        static string fontLocation = "Fonts/arial.ttf";
+        readonly static string fontLocation = "Fonts/arial.ttf";
         [Fact]
         public void ExpectCorrectOutput()
         {
